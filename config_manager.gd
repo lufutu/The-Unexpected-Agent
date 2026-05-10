@@ -92,6 +92,7 @@ func read_from_desktop_app(app: Control) -> void:
 	hook_test_mode = bool(app.get("hook_test_mode"))
 	auto_merge_cursor_hooks_on_run = bool(app.get("auto_merge_cursor_hooks_on_run"))
 	auto_merge_claude_hooks_on_run = bool(app.get("auto_merge_claude_hooks_on_run"))
+	hook_merge_target = int(app.get("hook_merge_target"))
 	show_menu_bar_icon = bool(app.get("show_menu_bar_icon"))
 
 

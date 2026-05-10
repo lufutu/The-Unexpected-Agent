@@ -4,6 +4,8 @@ A minimal **Godot 4.6** desktop companion: a floating duck that **speaks** and s
 
 Forked and slimmed down from the **pet-dock** Godot project (LimboAI roaming, Dialogic, and bulky assets removed).
 
+**Repository:** [github.com/lufutu/The-Unexpected-Agent](https://github.com/lufutu/The-Unexpected-Agent)
+
 ## Features
 
 - Always-on-top, transparent window; drag the duck to move it.
