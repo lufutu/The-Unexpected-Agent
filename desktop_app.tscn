@@ -1,0 +1,28 @@
+[gd_scene load_steps=5 format=3 uid="uid://bvuola2y0xifr"]
+
+[ext_resource type="Script" path="res://desktop_app.gd" id="1_desktop"]
+[ext_resource type="PackedScene" uid="uid://bu2ou4qdok4hu" path="res://top_down_character/top_down_character.tscn" id="2_character"]
+[ext_resource type="Script" path="res://top_down_character/agent_hook_server.gd" id="3_hook"]
+[ext_resource type="Script" path="res://config_manager.gd" id="4_config"]
+
+[node name="DesktopApp" type="Control"]
+custom_minimum_size = Vector2(600, 600)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_desktop")
+
+[node name="ConfigManager" type="Node" parent="."]
+script = ExtResource("4_config")
+
+[node name="AgentHookServer" type="Node" parent="."]
+process_mode = 3
+script = ExtResource("3_hook")
+
+[node name="TopDownCharacter" parent="." instance=ExtResource("2_character")]
+unique_name_in_owner = true
+position = Vector2(150, 150)

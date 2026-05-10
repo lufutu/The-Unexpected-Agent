@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/build
+/builds/
+
+*.dmg
+*.app
+*.import.bak
+.claude/settings.local.json

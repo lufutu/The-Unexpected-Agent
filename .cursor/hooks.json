@@ -1,0 +1,55 @@
+{
+	"version": 1,
+	"hooks": {
+		"afterAgentThought": [
+			{
+				"command": "curl -fsS -X POST http://127.0.0.1:9781/unexpected-agent/hook -H \"Content-Type: application/json\" --data-binary @- 2>/dev/null || true"
+			}
+		],
+		"afterAgentResponse": [
+			{
+				"command": "curl -fsS -X POST http://127.0.0.1:9781/unexpected-agent/hook -H \"Content-Type: application/json\" --data-binary @- 2>/dev/null || true"
+			}
+		],
+		"afterFileEdit": [
+			{
+				"command": "curl -fsS -X POST http://127.0.0.1:9781/unexpected-agent/hook -H \"Content-Type: application/json\" --data-binary @- 2>/dev/null || true"
+			}
+		],
+		"beforeShellExecution": [
+			{
+				"command": "curl -fsS -X POST http://127.0.0.1:9781/unexpected-agent/hook -H \"Content-Type: application/json\" --data-binary @- 2>/dev/null || true"
+			}
+		],
+		"afterShellExecution": [
+			{
+				"command": "curl -fsS -X POST http://127.0.0.1:9781/unexpected-agent/hook -H \"Content-Type: application/json\" --data-binary @- 2>/dev/null || true"
+			}
+		],
+		"stop": [
+			{
+				"command": "curl -fsS -X POST http://127.0.0.1:9781/unexpected-agent/hook -H \"Content-Type: application/json\" --data-binary @- 2>/dev/null || true"
+			}
+		],
+		"sessionStart": [
+			{
+				"command": "curl -fsS -X POST http://127.0.0.1:9781/unexpected-agent/hook -H \"Content-Type: application/json\" --data-binary @- 2>/dev/null || true"
+			}
+		],
+		"sessionEnd": [
+			{
+				"command": "curl -fsS -X POST http://127.0.0.1:9781/unexpected-agent/hook -H \"Content-Type: application/json\" --data-binary @- 2>/dev/null || true"
+			}
+		],
+		"preToolUse": [
+			{
+				"command": "curl -fsS -X POST http://127.0.0.1:9781/unexpected-agent/hook -H \"Content-Type: application/json\" --data-binary @- 2>/dev/null || true"
+			}
+		],
+		"postToolUse": [
+			{
+				"command": "curl -fsS -X POST http://127.0.0.1:9781/unexpected-agent/hook -H \"Content-Type: application/json\" --data-binary @- 2>/dev/null || true"
+			}
+		]
+	}
+}
